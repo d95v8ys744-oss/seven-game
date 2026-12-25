@@ -1,0 +1,16 @@
+{
+  "name": "seven-daily-life-game",
+  "version": "1.0.0",
+  "description": "七人日常（SEVEN）- 四人連線社交推理、任務生存、秘密投票與鬼抓人遊戲",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
